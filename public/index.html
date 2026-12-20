@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Screen 1: pick a username -->
+  <div id="login">
+    <h1>Join the chat</h1>
+    <input type="text" id="username-input" placeholder="Pick a username" maxlength="20">
+    <button id="join-btn">Join</button>
+  </div>
+
+  <!-- Screen 2: the chat -->
+  <div id="chat" class="hidden">
+    <header>Chat room</header>
+    <ul id="messages"></ul>
+    <div id="message-form">
+      <input type="text" id="message-input" placeholder="Type a message..." autocomplete="off">
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
